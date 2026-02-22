@@ -1,0 +1,19 @@
+# Environment file
+srcs/.env
+
+# Secrets (ignore all except .gitkeep)
+secrets/*
+!secrets/.gitkeep
+
+# Data directories (if ever created locally)
+home/
+data/
+
+# Docker volumes if accidentally created
+*.tar
+
+# Editor / OS junk
+*.swp
+*.swo
+.DS_Store
+.vscode/
